@@ -1,6 +1,6 @@
 # Hola, soy Diego 👋
 
-Desarrollador de software. Aquí iré subiendo los proyectos en los que trabajo.
+Ingeniero Informático . Aquí iré subiendo los proyectos en los que trabajo.
 
 ### 🛠️ Tecnologías
 
